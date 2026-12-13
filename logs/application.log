@@ -1,0 +1,21 @@
+2026-12-13 19:41:42,622 | INFO     | restaurant_orders_io.context | Restaurant orders import/export started
+2026-12-13 19:41:42,623 | WARNING  | restaurant_orders_io.services | Invalid record at line 2 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,624 | WARNING  | restaurant_orders_io.services | Invalid record at line 3 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,624 | WARNING  | restaurant_orders_io.services | Invalid record at line 4 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,624 | WARNING  | restaurant_orders_io.services | Invalid record at line 5 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,624 | WARNING  | restaurant_orders_io.services | Invalid record at line 6 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,624 | WARNING  | restaurant_orders_io.services | Invalid record at line 7 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,624 | WARNING  | restaurant_orders_io.services | Invalid record at line 8 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,624 | WARNING  | restaurant_orders_io.services | Invalid record at line 9 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,625 | WARNING  | restaurant_orders_io.services | Invalid record at line 10 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,625 | WARNING  | restaurant_orders_io.services | Invalid record at line 11 (field=order_id): Missing required field 'order_id'
+2026-12-13 19:41:42,630 | INFO     | restaurant_orders_io.context | Restaurant orders import/export finished in 0.006843 s
+2026-12-13 19:41:42,630 | INFO     | __main__ | Summary | total=10 | valid=0 | invalid=10 | exported=0 | revenue=0.00
+2026-12-13 19:42:36,021 | INFO     | restaurant_orders_io.context | Restaurant orders import/export started
+2026-12-13 19:42:36,022 | WARNING  | restaurant_orders_io.services | Invalid record at line 6 (field=dish): Dish name must not be empty
+2026-12-13 19:42:36,022 | WARNING  | restaurant_orders_io.services | Invalid record at line 7 (field=category): Invalid category 'fastfood': allowed values are [desserts, drinks, mains, starters]
+2026-12-13 19:42:36,023 | WARNING  | restaurant_orders_io.services | Invalid record at line 8 (field=price): Invalid price '-15.0': must be > 0
+2026-12-13 19:42:36,023 | WARNING  | restaurant_orders_io.services | Invalid record at line 9 (field=quantity): Invalid quantity '0': must be > 0
+2026-12-13 19:42:36,023 | WARNING  | restaurant_orders_io.services | Invalid record at line 10 (field=order_id): Invalid order_id 'abc': must be an integer
+2026-12-13 19:42:36,028 | INFO     | restaurant_orders_io.context | Restaurant orders import/export finished in 0.006184 s
+2026-12-13 19:42:36,028 | INFO     | __main__ | Summary | total=10 | valid=5 | invalid=5 | exported=5 | revenue=1215.50

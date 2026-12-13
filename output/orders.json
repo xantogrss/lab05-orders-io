@@ -1,0 +1,42 @@
+[
+{
+  "order_id": 101,
+  "dish": "Margherita Pizza",
+  "category": "mains",
+  "price": 240.0,
+  "quantity": 2,
+  "total_price": 480.0
+},
+{
+  "order_id": 102,
+  "dish": "Caesar Salad",
+  "category": "starters",
+  "price": 165.5,
+  "quantity": 1,
+  "total_price": 165.5
+},
+{
+  "order_id": 103,
+  "dish": "Espresso",
+  "category": "drinks",
+  "price": 55.0,
+  "quantity": 3,
+  "total_price": 165.0
+},
+{
+  "order_id": 104,
+  "dish": "Tiramisu",
+  "category": "desserts",
+  "price": 130.0,
+  "quantity": 2,
+  "total_price": 260.0
+},
+{
+  "order_id": 109,
+  "dish": "Cheesecake",
+  "category": "desserts",
+  "price": 145.0,
+  "quantity": 1,
+  "total_price": 145.0
+}
+]

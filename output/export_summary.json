@@ -1,0 +1,9 @@
+{
+  "output_file": "output\\orders.json",
+  "mode": "tolerant",
+  "records_total": 10,
+  "records_valid": 5,
+  "records_invalid": 5,
+  "records_exported": 5,
+  "total_revenue": 1215.5
+}

@@ -1,0 +1,22 @@
+﻿input:
+  path: data/orders.csv
+
+output:
+  path: output/orders.json
+  summary_path: output/export_summary.json
+
+restaurant:
+  allowed_categories:
+    - starters
+    - mains
+    - desserts
+    - drinks
+  min_price: 20.0
+  max_price: 5000.0
+
+processing:
+  skip_invalid: true
+
+logging:
+  level: INFO
+  path: logs/application.log
