@@ -1,6 +1,6 @@
-﻿"""Reliable import/export module for restaurant orders."""
+"""Reliable import/export module for restaurant orders."""
 
-from restaurant_orders_io.exceptions import (
+from reliable_importer.exceptions import (
     ApplicationError,
     ConfigurationError,
     DataError,
@@ -8,7 +8,7 @@ from restaurant_orders_io.exceptions import (
     DataImportError,
     RecordValidationError,
 )
-from restaurant_orders_io.models import Order
+from reliable_importer.models import Order
 
 __all__ = [
     "ApplicationError",

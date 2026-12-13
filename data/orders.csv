@@ -1,11 +1,10 @@
 order_id,dish,category,price,quantity
-101,Margherita Pizza,mains,240.0,2
-102,Caesar Salad,starters,165.5,1
-103,Espresso,drinks,55.0,3
-104,Tiramisu,desserts,130.0,2
-105,,mains,300.0,1
-106,Steak Ribeye,fastfood,650.0,1
-107,Lemonade,drinks,-15.0,2
-108,Soup of the Day,starters,110.0,0
-abc,Pasta Carbonara,mains,220.0,1
-109,Cheesecake,desserts,145.0,1
+1,Margherita Pizza,mains,240.0,2
+2,Caesar Salad,starters,165.0,1
+3,Espresso,drinks,60.0,2
+4,,mains,300.0,1
+5,Burger,fastfood,180.0,1
+6,Lemonade,drinks,-20.0,1
+7,Soup,starters,120.0,0
+abc,Pasta,mains,210.0,1
+8,Tiramisu,desserts,140.0,1

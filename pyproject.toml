@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "restaurant-orders-io"
+name = "reliable-importer"
 version = "0.1.0"
-description = "Reliable import, validation, and atomic export for restaurant orders (Lab 05, Variant 11)"
+description = "Lab 05 Variant 11: Restaurant Orders Import and Export System"
 requires-python = ">=3.11"
 dependencies = [
     "PyYAML>=6.0",
@@ -13,8 +13,3 @@ dependencies = [
 
 [tool.setuptools.packages.find]
 where = ["src"]
-
-[tool.mypy]
-python_version = "3.11"
-strict = true
-mypy_path = "src"

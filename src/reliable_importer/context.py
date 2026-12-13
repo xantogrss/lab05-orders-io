@@ -1,4 +1,4 @@
-﻿"""Custom context managers for operation timing and lifecycle logging."""
+"""Custom context managers for operation timing and lifecycle logging."""
 
 from collections.abc import Iterator
 from contextlib import contextmanager

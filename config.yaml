@@ -1,9 +1,10 @@
 ﻿input:
   path: data/orders.csv
+  format: csv
 
 output:
   path: output/orders.json
-  summary_path: output/export_summary.json
+  format: json
 
 restaurant:
   allowed_categories:
@@ -11,7 +12,7 @@ restaurant:
     - mains
     - desserts
     - drinks
-  min_price: 20.0
+  min_price: 10.0
   max_price: 5000.0
 
 processing:

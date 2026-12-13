@@ -19,3 +19,19 @@
 2026-12-13 19:42:36,023 | WARNING  | restaurant_orders_io.services | Invalid record at line 10 (field=order_id): Invalid order_id 'abc': must be an integer
 2026-12-13 19:42:36,028 | INFO     | restaurant_orders_io.context | Restaurant orders import/export finished in 0.006184 s
 2026-12-13 19:42:36,028 | INFO     | __main__ | Summary | total=10 | valid=5 | invalid=5 | exported=5 | revenue=1215.50
+2026-12-13 19:47:27,860 | INFO     | restaurant_orders_io.context | Restaurant orders import/export started
+2026-12-13 19:47:27,861 | WARNING  | restaurant_orders_io.services | Invalid record at line 6 (field=dish): Dish name must not be empty
+2026-12-13 19:47:27,862 | WARNING  | restaurant_orders_io.services | Invalid record at line 7 (field=category): Invalid category 'fastfood': allowed values are [desserts, drinks, mains, starters]
+2026-12-13 19:47:27,862 | WARNING  | restaurant_orders_io.services | Invalid record at line 8 (field=price): Invalid price '-15.0': must be > 0
+2026-12-13 19:47:27,862 | WARNING  | restaurant_orders_io.services | Invalid record at line 9 (field=quantity): Invalid quantity '0': must be > 0
+2026-12-13 19:47:27,862 | WARNING  | restaurant_orders_io.services | Invalid record at line 10 (field=order_id): Invalid order_id 'abc': must be an integer
+2026-12-13 19:47:27,867 | INFO     | restaurant_orders_io.context | Restaurant orders import/export finished in 0.006363 s
+2026-12-13 19:47:27,867 | INFO     | __main__ | Summary | total=10 | valid=5 | invalid=5 | exported=5 | revenue=1215.50
+2026-12-13 20:20:58,514 | INFO | reliable_importer.utils | Order import/export started
+2026-12-13 20:20:58,516 | WARNING | reliable_importer.services | Invalid record at line 5 (field=dish): Dish name is empty
+2026-12-13 20:20:58,516 | WARNING | reliable_importer.services | Invalid record at line 6 (field=category): Invalid category 'fastfood'
+2026-12-13 20:20:58,516 | WARNING | reliable_importer.services | Invalid record at line 7 (field=price): Price must be > 0, got -20.0
+2026-12-13 20:20:58,516 | WARNING | reliable_importer.services | Invalid record at line 8 (field=quantity): Quantity must be > 0, got 0
+2026-12-13 20:20:58,516 | WARNING | reliable_importer.services | Invalid record at line 9 (field=order_id): Invalid order_id 'abc': must be an integer
+2026-12-13 20:20:58,517 | INFO | reliable_importer.utils | Order import/export finished in 0.002080 s
+2026-12-13 20:20:58,517 | INFO | __main__ | Total=9, valid=4, invalid=5, exported=4
